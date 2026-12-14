@@ -160,8 +160,8 @@ Her milisaniyede: sensörleri oku → kontrolcü tork hesapla → torku uygula �
 ### Kurulum
 
 ```bash
-git clone https://github.com/ibrahimCali27/vision-guided-assembly.git
-cd [depo-adi]
+git clone https://github.com/ibrahimCali27/Vision-Guided-Precision-Assembly.git
+cd vision-guided-assembly
 pip install -r requirements.txt
 
 # Robot modeli
