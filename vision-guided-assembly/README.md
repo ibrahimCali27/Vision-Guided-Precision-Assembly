@@ -47,8 +47,8 @@ Bir robot kolu, masada dağınık duran bir pimi kamerayla bulur, alır ve yaln�
 | **Kurum** | Bursa Uludağ Üniversitesi, Mühendislik Fakültesi, Bilgisayar Mühendisliği |
 | **Dönem** | 2026–2027 Güz |
 
-| Grup üyesi | Öğrenci no | Görev |
-|---|---|---|
+| Grup üyesi | Öğrenci no |
+|---|---|
 | Hatice Nur İbiş | 032290065 |
 | İbrahim Çalı | 032390019 |
 
