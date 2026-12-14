@@ -1,0 +1,13 @@
+strateji,poz_hatasi_mm,kosu,basari_%,ort_tepe_kuvvet_N,ort_takma_suresi_s,ort_deneme,hizasizlik,sikisma,asiri_kuvvet
+pozisyon,0.0,12,91.7,17.5,3.2,1.0,0,0,1
+pozisyon,1.0,12,41.7,93.1,3.2,1.0,0,0,7
+pozisyon,2.0,12,0.0,152.5,3.2,1.0,0,0,12
+pozisyon,3.0,12,0.0,152.9,3.2,1.0,0,0,12
+impedans,0.0,12,83.3,5.0,2.67,1.0,2,0,0
+impedans,1.0,12,16.7,3.8,1.66,1.0,10,0,0
+impedans,2.0,12,0.0,3.5,1.4,1.0,12,0,0
+impedans,3.0,12,0.0,3.5,1.42,1.0,12,0,0
+impedans_arama,0.0,12,100.0,5.4,2.72,1.0,0,0,0
+impedans_arama,1.0,12,100.0,11.3,3.87,1.0,0,0,0
+impedans_arama,2.0,12,100.0,13.5,5.66,1.0,0,0,0
+impedans_arama,3.0,12,100.0,15.4,7.88,1.0,0,0,0

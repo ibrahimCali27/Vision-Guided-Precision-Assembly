@@ -1,0 +1,4 @@
+# Python 3.10+ (gelistirmede Python 3.12 kullanildi)
+mujoco>=4.1
+numpy>=2.0
+matplotlib>=3.8
