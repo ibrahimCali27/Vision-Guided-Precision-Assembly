@@ -50,7 +50,7 @@ Bir robot kolu, masada dağınık duran bir pimi kamerayla bulur, alır ve yaln�
 | Grup üyesi | Öğrenci no | Görev |
 |---|---|---|
 | Hatice Nur İbiş | 032290065 | [Görev] |
-| [Grup üyesi 2] | [Öğrenci no] | [Görev] |
+| İbrahim Çalı | 032390019 | [Görev] |
 
 ## 02. Amaç, problem tanımı ve kapsam
 
