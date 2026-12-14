@@ -2,5 +2,5 @@
 
 Her grup üyesinin CV'si bu klasöre PDF olarak eklenir:
 
-- `Hatice_Nur_Ibis_CV.pdf`
+- Hatice Nur İbiş `[cv.haticenur.pdf](https://github.com/user-attachments/files/36326259/cv.haticenur.pdf)`
 - `[Grup üyesi 2]_CV.pdf`
