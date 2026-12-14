@@ -42,15 +42,15 @@ Bir robot kolu, masada dağınık duran bir pimi kamerayla bulur, alır ve yaln�
 | | |
 |---|---|
 | **Proje adı** | Vision-Guided Precision Assembly with Contact-Aware Control |
-| **Konu numarası** | [Konu no] |
+| **Konu numarası** | 04 |
 | **Ders** | Robot Tasarımı ve Uygulamaları |
 | **Kurum** | Bursa Uludağ Üniversitesi, Mühendislik Fakültesi, Bilgisayar Mühendisliği |
 | **Dönem** | 2026–2027 Güz |
 
 | Grup üyesi | Öğrenci no | Görev |
 |---|---|---|
-| Hatice Nur İbiş | 032290065 | [Görev] |
-| İbrahim Çalı | 032390019 | [Görev] |
+| Hatice Nur İbiş | 032290065 |
+| İbrahim Çalı | 032390019 |
 
 ## 02. Amaç, problem tanımı ve kapsam
 
