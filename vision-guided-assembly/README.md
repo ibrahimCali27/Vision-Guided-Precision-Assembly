@@ -160,7 +160,7 @@ Her milisaniyede: sensörleri oku → kontrolcü tork hesapla → torku uygula �
 ### Kurulum
 
 ```bash
-git clone https://github.com/[kullanici-adi]/[depo-adi].git
+git clone https://github.com/ibrahimCali27/vision-guided-assembly.git
 cd [depo-adi]
 pip install -r requirements.txt
 
